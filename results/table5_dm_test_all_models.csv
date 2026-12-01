@@ -1,0 +1,43 @@
+target,category,model,vs,DM_stat,p_value,better_and_significant_5pct
+target_vol,Equity,Random Forest,Naive baseline,-1.073,0.2851,False
+target_vol,Equity,XGBoost,Naive baseline,-1.031,0.3044,False
+target_vol,Equity,LightGBM,Naive baseline,-1.178,0.2409,False
+target_vol,Equity,LSTM,Naive baseline,-0.257,0.7973,False
+target_vol,Equity,iTransformer,Naive baseline,0.004,0.9971,False
+target_vol,Equity,iTransformer (cross-fund),Naive baseline,-0.444,0.6576,False
+target_vol,Debt,Random Forest,Naive baseline,-0.741,0.4603,False
+target_vol,Debt,XGBoost,Naive baseline,-1.012,0.3134,False
+target_vol,Debt,LightGBM,Naive baseline,-1.101,0.2728,False
+target_vol,Debt,LSTM,Naive baseline,-1.188,0.237,False
+target_vol,Debt,iTransformer,Naive baseline,-0.543,0.5878,False
+target_vol,Debt,iTransformer (cross-fund),Naive baseline,0.253,0.8006,False
+target_vol,Hybrid,Random Forest,Naive baseline,-1.041,0.2998,False
+target_vol,Hybrid,XGBoost,Naive baseline,-0.968,0.3347,False
+target_vol,Hybrid,LightGBM,Naive baseline,-0.938,0.3501,False
+target_vol,Hybrid,LSTM,Naive baseline,-0.054,0.957,False
+target_vol,Hybrid,iTransformer,Naive baseline,0.625,0.5329,False
+target_vol,Hybrid,iTransformer (cross-fund),Naive baseline,0.123,0.9024,False
+target_vol,Equity,iTransformer (cross-fund),iTransformer,-1.289,0.1996,False
+target_vol,Debt,iTransformer (cross-fund),iTransformer,3.28,0.0013,False
+target_vol,Hybrid,iTransformer (cross-fund),iTransformer,-1.305,0.1941,False
+target_ret,Equity,Random Forest,Zero return,2.704,0.0078,False
+target_ret,Equity,XGBoost,Zero return,0.531,0.5962,False
+target_ret,Equity,LightGBM,Zero return,0.583,0.5612,False
+target_ret,Equity,LSTM,Zero return,0.723,0.471,False
+target_ret,Equity,iTransformer,Zero return,0.902,0.3689,False
+target_ret,Equity,iTransformer (cross-fund),Zero return,0.271,0.7865,False
+target_ret,Debt,Random Forest,Zero return,2.36,0.0198,False
+target_ret,Debt,XGBoost,Zero return,0.53,0.597,False
+target_ret,Debt,LightGBM,Zero return,0.55,0.5833,False
+target_ret,Debt,LSTM,Zero return,0.591,0.5553,False
+target_ret,Debt,iTransformer,Zero return,0.825,0.411,False
+target_ret,Debt,iTransformer (cross-fund),Zero return,-2.75,0.0068,True
+target_ret,Hybrid,Random Forest,Zero return,-0.159,0.8739,False
+target_ret,Hybrid,XGBoost,Zero return,0.47,0.639,False
+target_ret,Hybrid,LightGBM,Zero return,0.357,0.7215,False
+target_ret,Hybrid,LSTM,Zero return,1.433,0.1543,False
+target_ret,Hybrid,iTransformer,Zero return,1.404,0.1628,False
+target_ret,Hybrid,iTransformer (cross-fund),Zero return,0.471,0.6387,False
+target_ret,Equity,iTransformer (cross-fund),iTransformer,-0.873,0.3845,False
+target_ret,Debt,iTransformer (cross-fund),iTransformer,-7.288,0.0,True
+target_ret,Hybrid,iTransformer (cross-fund),iTransformer,-1.526,0.1295,False

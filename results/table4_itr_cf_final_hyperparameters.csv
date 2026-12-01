@@ -1,0 +1,7 @@
+target,category,schemes,lookback,d_model,layers,d_ff,best_epoch,train_samples
+target_vol,Equity,17,60,64,1,128,23,438
+target_vol,Debt,17,20,64,2,128,21,439
+target_vol,Hybrid,16,60,64,2,128,12,438
+target_ret,Equity,17,60,32,2,64,6,438
+target_ret,Debt,17,20,64,1,128,2,439
+target_ret,Hybrid,16,60,32,1,64,10,438

@@ -1,0 +1,19 @@
+target,category,model,vs,DM_stat,p_value,significant_5pct
+target_vol,Equity,Random Forest,Naive baseline,-1.073,0.2851,False
+target_vol,Equity,XGBoost,Naive baseline,-1.031,0.3044,False
+target_vol,Equity,LightGBM,Naive baseline,-1.178,0.2409,False
+target_vol,Debt,Random Forest,Naive baseline,-0.741,0.4603,False
+target_vol,Debt,XGBoost,Naive baseline,-1.012,0.3134,False
+target_vol,Debt,LightGBM,Naive baseline,-1.101,0.2728,False
+target_vol,Hybrid,Random Forest,Naive baseline,-1.041,0.2998,False
+target_vol,Hybrid,XGBoost,Naive baseline,-0.968,0.3347,False
+target_vol,Hybrid,LightGBM,Naive baseline,-0.938,0.3501,False
+target_ret,Equity,Random Forest,Zero return,2.704,0.0078,False
+target_ret,Equity,XGBoost,Zero return,0.531,0.5962,False
+target_ret,Equity,LightGBM,Zero return,0.583,0.5612,False
+target_ret,Debt,Random Forest,Zero return,2.36,0.0198,False
+target_ret,Debt,XGBoost,Zero return,0.53,0.597,False
+target_ret,Debt,LightGBM,Zero return,0.55,0.5833,False
+target_ret,Hybrid,Random Forest,Zero return,-0.159,0.8739,False
+target_ret,Hybrid,XGBoost,Zero return,0.47,0.639,False
+target_ret,Hybrid,LightGBM,Zero return,0.357,0.7215,False

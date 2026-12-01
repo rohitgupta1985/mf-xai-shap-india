@@ -1,0 +1,4 @@
+category,model,test_first_vs_second_half,train_vs_test,top3_first_half,top3_second_half
+Debt,LSTM,0.9376623376623376,0.9441558441558441,"roll_std_30, roll_std_14, drawdown_60","roll_std_30, roll_std_14, drawdown_60"
+Equity,LightGBM,0.9155844155844156,0.9766233766233766,"roll_mean_30, ret_60d, roll_std_30","ret_60d, roll_mean_30, roll_std_14"
+Hybrid,Random Forest,0.9883116883116884,0.9948051948051948,"roll_std_30, roll_std_14, roll_std_7","roll_std_30, roll_std_14, roll_std_7"

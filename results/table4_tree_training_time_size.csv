@@ -1,0 +1,19 @@
+target,category,model,train_rows,fit_seconds,predict_ms_per_1000_rows,model_size_MB,trees
+target_vol,Equity,Random Forest,7426,3.5,49.24,5.0,300
+target_vol,Equity,XGBoost,7426,4.07,12.74,1.96,684
+target_vol,Equity,LightGBM,7426,0.55,15.96,0.53,175
+target_vol,Debt,Random Forest,7297,2.56,81.75,1.88,300
+target_vol,Debt,XGBoost,7297,1.75,4.26,0.8,219
+target_vol,Debt,LightGBM,7297,1.04,15.47,0.94,308
+target_vol,Hybrid,Random Forest,6965,3.39,61.63,7.47,300
+target_vol,Hybrid,XGBoost,6965,1.18,4.49,0.55,123
+target_vol,Hybrid,LightGBM,6965,0.42,5.04,0.42,138
+target_ret,Equity,Random Forest,7426,2.37,111.75,1.71,300
+target_ret,Equity,XGBoost,7426,0.46,2.45,0.26,5
+target_ret,Equity,LightGBM,7426,0.21,1.22,0.02,4
+target_ret,Debt,Random Forest,7297,2.6,96.54,0.56,300
+target_ret,Debt,XGBoost,7297,0.5,18.2,0.24,1
+target_ret,Debt,LightGBM,7297,0.31,2.53,0.02,2
+target_ret,Hybrid,Random Forest,6965,5.76,184.14,0.91,300
+target_ret,Hybrid,XGBoost,6965,0.78,2.97,0.29,18
+target_ret,Hybrid,LightGBM,6965,0.27,2.4,0.07,21

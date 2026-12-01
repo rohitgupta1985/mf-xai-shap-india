@@ -1,0 +1,7 @@
+check,value
+Rows in file,37001
+"Duplicate (scheme, date) rows",0
+Missing values,0
+Non-positive NAVs,0
+Weekend rows removed (Liquid/Overnight funds),457
+Rows used,36544

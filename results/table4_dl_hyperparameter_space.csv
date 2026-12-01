@@ -1,0 +1,5 @@
+model,candidate,hidden,layers,dropout,lookback,lr,weight_decay,batch,max_epochs,patience,d_model,heads,d_ff
+LSTM,1,32.0,1,0.3,20,0.0005,0.001,256,80,10,,,
+LSTM,2,64.0,2,0.3,20,0.0005,0.001,256,80,10,,,
+iTransformer,1,,1,0.2,20,0.0005,0.001,256,80,10,32.0,4.0,64.0
+iTransformer,2,,2,0.3,20,0.0005,0.001,256,80,10,64.0,4.0,128.0

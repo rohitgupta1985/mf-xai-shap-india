@@ -1,0 +1,4 @@
+category,acf_ret_lag1,acf_absret_lag1,acf_absret_lag20
+Equity,0.001,0.233,0.062
+Debt,0.058,0.108,0.09
+Hybrid,-0.078,0.203,0.057

@@ -1,0 +1,3 @@
+,test_RMSE,month_share_%,top_3_features
+with calendar,5.668,25.2,"month, ret_60d, roll_std_30"
+final (no calendar),5.94,0,"roll_mean_30, ret_60d, nav_vs_ma50"

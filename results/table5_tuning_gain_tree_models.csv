@@ -1,0 +1,19 @@
+target,category,model,default,tuned,change_pct
+target_ret,Debt,LightGBM,0.56,0.557,-0.502
+target_ret,Debt,Random Forest,0.764,0.619,-18.948
+target_ret,Debt,XGBoost,0.581,0.556,-4.341
+target_ret,Equity,LightGBM,5.523,5.51,-0.225
+target_ret,Equity,Random Forest,6.519,5.734,-12.044
+target_ret,Equity,XGBoost,5.659,5.483,-3.105
+target_ret,Hybrid,LightGBM,2.711,2.718,0.239
+target_ret,Hybrid,Random Forest,2.555,2.581,1.047
+target_ret,Hybrid,XGBoost,2.747,2.746,-0.012
+target_vol,Debt,LightGBM,0.719,0.71,-1.331
+target_vol,Debt,Random Forest,0.709,0.726,2.351
+target_vol,Debt,XGBoost,0.727,0.717,-1.379
+target_vol,Equity,LightGBM,5.801,5.743,-0.998
+target_vol,Equity,Random Forest,5.754,5.755,0.003
+target_vol,Equity,XGBoost,6.045,5.94,-1.746
+target_vol,Hybrid,LightGBM,3.559,3.466,-2.616
+target_vol,Hybrid,Random Forest,3.532,3.416,-3.277
+target_vol,Hybrid,XGBoost,3.572,3.485,-2.426

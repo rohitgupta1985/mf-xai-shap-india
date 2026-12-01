@@ -1,0 +1,190 @@
+category,model,feature,importance
+Equity,Random Forest,ret_1d,0.013457382579424047
+Equity,Random Forest,ret_5d,0.03444893955480735
+Equity,Random Forest,ret_10d,0.028629099455407765
+Equity,Random Forest,ret_20d,0.0511021769020053
+Equity,Random Forest,ret_60d,0.16068434503640797
+Equity,Random Forest,ret_lag2,0.010554288447739464
+Equity,Random Forest,ret_lag3,0.00609915651302346
+Equity,Random Forest,ret_lag4,0.007225282558047611
+Equity,Random Forest,ret_lag5,0.01083370841012174
+Equity,Random Forest,roll_mean_7,0.026340405499495935
+Equity,Random Forest,roll_std_7,0.0325865505296791
+Equity,Random Forest,roll_mean_14,0.04171125164894946
+Equity,Random Forest,roll_std_14,0.11542791206391079
+Equity,Random Forest,roll_mean_30,0.10502210071254
+Equity,Random Forest,roll_std_30,0.05888088284082253
+Equity,Random Forest,nav_vs_ma20,0.016396367413463352
+Equity,Random Forest,nav_vs_ma50,0.0475714464901457
+Equity,Random Forest,drawdown_60,0.055520563317792086
+Equity,Random Forest,cat_ret_5d,0.0657591323901927
+Equity,Random Forest,mkt_eq_ret_1d,0.04839807165361699
+Equity,Random Forest,mkt_eq_ret_5d,0.06335093598240665
+Equity,XGBoost,ret_1d,0.027768545887192558
+Equity,XGBoost,ret_5d,0.056390954419633536
+Equity,XGBoost,ret_10d,0.04421164632632011
+Equity,XGBoost,ret_20d,0.05180483504402768
+Equity,XGBoost,ret_60d,0.09496374036981688
+Equity,XGBoost,ret_lag2,0.022640836337239904
+Equity,XGBoost,ret_lag3,0.019317458172047816
+Equity,XGBoost,ret_lag4,0.022425434456223043
+Equity,XGBoost,ret_lag5,0.020254961038193145
+Equity,XGBoost,roll_mean_7,0.02994350641755411
+Equity,XGBoost,roll_std_7,0.03453765565669744
+Equity,XGBoost,roll_mean_14,0.0509386826656268
+Equity,XGBoost,roll_std_14,0.06977122536939477
+Equity,XGBoost,roll_mean_30,0.07552391572013184
+Equity,XGBoost,roll_std_30,0.04591760210385926
+Equity,XGBoost,nav_vs_ma20,0.026210074358063724
+Equity,XGBoost,nav_vs_ma50,0.048262042860017826
+Equity,XGBoost,drawdown_60,0.04283772568545214
+Equity,XGBoost,cat_ret_5d,0.07759986361860721
+Equity,XGBoost,mkt_eq_ret_1d,0.06384168058044018
+Equity,XGBoost,mkt_eq_ret_5d,0.07483761291346001
+Equity,LightGBM,ret_1d,0.012628582195325939
+Equity,LightGBM,ret_5d,0.02918494274760485
+Equity,LightGBM,ret_10d,0.033978148043257723
+Equity,LightGBM,ret_20d,0.043378494124140396
+Equity,LightGBM,ret_60d,0.13859460312942595
+Equity,LightGBM,ret_lag2,0.015667006627653843
+Equity,LightGBM,ret_lag3,0.009077831842181066
+Equity,LightGBM,ret_lag4,0.006995323052895064
+Equity,LightGBM,ret_lag5,0.012093946488927912
+Equity,LightGBM,roll_mean_7,0.02342182930227876
+Equity,LightGBM,roll_std_7,0.027655493024325958
+Equity,LightGBM,roll_mean_14,0.03511916325090814
+Equity,LightGBM,roll_std_14,0.10443988626349854
+Equity,LightGBM,roll_mean_30,0.08847763168128453
+Equity,LightGBM,roll_std_30,0.0681624515022836
+Equity,LightGBM,nav_vs_ma20,0.009833440638762049
+Equity,LightGBM,nav_vs_ma50,0.04430569251435562
+Equity,LightGBM,drawdown_60,0.026519334917933984
+Equity,LightGBM,cat_ret_5d,0.11656682637500143
+Equity,LightGBM,mkt_eq_ret_1d,0.11456983377441023
+Equity,LightGBM,mkt_eq_ret_5d,0.0393295385035444
+Debt,Random Forest,ret_1d,0.0009227131505884032
+Debt,Random Forest,ret_5d,0.004358872802370752
+Debt,Random Forest,ret_10d,0.006372115463221177
+Debt,Random Forest,ret_20d,0.015689050423653417
+Debt,Random Forest,ret_60d,0.024761892387935316
+Debt,Random Forest,ret_lag2,0.0008846528154176911
+Debt,Random Forest,ret_lag3,0.00036152739673991473
+Debt,Random Forest,ret_lag4,0.00039651819664312426
+Debt,Random Forest,ret_lag5,0.0004457012566579735
+Debt,Random Forest,roll_mean_7,0.006841650966317718
+Debt,Random Forest,roll_std_7,0.08775496135867059
+Debt,Random Forest,roll_mean_14,0.019847715614552407
+Debt,Random Forest,roll_std_14,0.22700104991564682
+Debt,Random Forest,roll_mean_30,0.014325112290892913
+Debt,Random Forest,roll_std_30,0.5258526834707767
+Debt,Random Forest,nav_vs_ma20,0.01508351686043273
+Debt,Random Forest,nav_vs_ma50,0.02644489843560487
+Debt,Random Forest,drawdown_60,0.013614512838306
+Debt,Random Forest,cat_ret_5d,0.005775357478639972
+Debt,Random Forest,mkt_eq_ret_1d,0.0004904978358552507
+Debt,Random Forest,mkt_eq_ret_5d,0.0027749990410764133
+Debt,XGBoost,ret_1d,0.008688426406628494
+Debt,XGBoost,ret_5d,0.0207643784246855
+Debt,XGBoost,ret_10d,0.01820075290071237
+Debt,XGBoost,ret_20d,0.024404214217803907
+Debt,XGBoost,ret_60d,0.03365564653019553
+Debt,XGBoost,ret_lag2,0.008514981550337176
+Debt,XGBoost,ret_lag3,0.007494455988161661
+Debt,XGBoost,ret_lag4,0.007693388348854002
+Debt,XGBoost,ret_lag5,0.00945944134271865
+Debt,XGBoost,roll_mean_7,0.019423318646950936
+Debt,XGBoost,roll_std_7,0.054565190201747236
+Debt,XGBoost,roll_mean_14,0.05372691794460148
+Debt,XGBoost,roll_std_14,0.125547466206833
+Debt,XGBoost,roll_mean_30,0.023536685393871375
+Debt,XGBoost,roll_std_30,0.4316080724226595
+Debt,XGBoost,nav_vs_ma20,0.05115197498892297
+Debt,XGBoost,nav_vs_ma50,0.03003236220154948
+Debt,XGBoost,drawdown_60,0.023432351190522897
+Debt,XGBoost,cat_ret_5d,0.021226459698979135
+Debt,XGBoost,mkt_eq_ret_1d,0.010836986612922773
+Debt,XGBoost,mkt_eq_ret_5d,0.016036528780341983
+Debt,LightGBM,ret_1d,0.0037185316502817865
+Debt,LightGBM,ret_5d,0.011225720775784898
+Debt,LightGBM,ret_10d,0.006652969568666302
+Debt,LightGBM,ret_20d,0.015020679237065643
+Debt,LightGBM,ret_60d,0.03717774280005024
+Debt,LightGBM,ret_lag2,0.002925924113676595
+Debt,LightGBM,ret_lag3,0.002509565066339028
+Debt,LightGBM,ret_lag4,0.0027482548598771425
+Debt,LightGBM,ret_lag5,0.003233387242188233
+Debt,LightGBM,roll_mean_7,0.012839164024116117
+Debt,LightGBM,roll_std_7,0.03327920752859267
+Debt,LightGBM,roll_mean_14,0.029898266974315996
+Debt,LightGBM,roll_std_14,0.09852807870853948
+Debt,LightGBM,roll_mean_30,0.021802287539064928
+Debt,LightGBM,roll_std_30,0.6459496989833741
+Debt,LightGBM,nav_vs_ma20,0.016260727491291805
+Debt,LightGBM,nav_vs_ma50,0.011638861234948833
+Debt,LightGBM,drawdown_60,0.0036896802431317273
+Debt,LightGBM,cat_ret_5d,0.021328262626853504
+Debt,LightGBM,mkt_eq_ret_1d,0.005690766737389902
+Debt,LightGBM,mkt_eq_ret_5d,0.013882222594451083
+Hybrid,Random Forest,ret_1d,0.0037376565951497587
+Hybrid,Random Forest,ret_5d,0.01004192211036567
+Hybrid,Random Forest,ret_10d,0.009409776993956388
+Hybrid,Random Forest,ret_20d,0.020460601160889155
+Hybrid,Random Forest,ret_60d,0.043157411801684996
+Hybrid,Random Forest,ret_lag2,0.002491277433430677
+Hybrid,Random Forest,ret_lag3,0.0023597043555998636
+Hybrid,Random Forest,ret_lag4,0.0016984036305991118
+Hybrid,Random Forest,ret_lag5,0.0033293379945842135
+Hybrid,Random Forest,roll_mean_7,0.006223130708953959
+Hybrid,Random Forest,roll_std_7,0.0954794041068994
+Hybrid,Random Forest,roll_mean_14,0.014864161809541457
+Hybrid,Random Forest,roll_std_14,0.21654424168502157
+Hybrid,Random Forest,roll_mean_30,0.03376372448363495
+Hybrid,Random Forest,roll_std_30,0.43189881415278797
+Hybrid,Random Forest,nav_vs_ma20,0.017430070422442445
+Hybrid,Random Forest,nav_vs_ma50,0.03235738387191475
+Hybrid,Random Forest,drawdown_60,0.02210778591920612
+Hybrid,Random Forest,cat_ret_5d,0.01301925608314075
+Hybrid,Random Forest,mkt_eq_ret_1d,0.006831210007408496
+Hybrid,Random Forest,mkt_eq_ret_5d,0.012794724672788414
+Hybrid,XGBoost,ret_1d,0.016099867439262117
+Hybrid,XGBoost,ret_5d,0.029514599488055675
+Hybrid,XGBoost,ret_10d,0.025524427773024307
+Hybrid,XGBoost,ret_20d,0.026484120353109857
+Hybrid,XGBoost,ret_60d,0.037332071353916606
+Hybrid,XGBoost,ret_lag2,0.01187016978831111
+Hybrid,XGBoost,ret_lag3,0.013026114398307467
+Hybrid,XGBoost,ret_lag4,0.011540879252009348
+Hybrid,XGBoost,ret_lag5,0.016569447759953008
+Hybrid,XGBoost,roll_mean_7,0.018182856183222306
+Hybrid,XGBoost,roll_std_7,0.060740694298785584
+Hybrid,XGBoost,roll_mean_14,0.02464743477984874
+Hybrid,XGBoost,roll_std_14,0.12174103389626943
+Hybrid,XGBoost,roll_mean_30,0.03711555746886477
+Hybrid,XGBoost,roll_std_30,0.3301783996926784
+Hybrid,XGBoost,nav_vs_ma20,0.02709064607862509
+Hybrid,XGBoost,nav_vs_ma50,0.05330924262459532
+Hybrid,XGBoost,drawdown_60,0.024336378609322227
+Hybrid,XGBoost,cat_ret_5d,0.04107018432439472
+Hybrid,XGBoost,mkt_eq_ret_1d,0.032587291752534615
+Hybrid,XGBoost,mkt_eq_ret_5d,0.041038582684909265
+Hybrid,LightGBM,ret_1d,0.001946333806055415
+Hybrid,LightGBM,ret_5d,0.013399322446106332
+Hybrid,LightGBM,ret_10d,0.00754721165471445
+Hybrid,LightGBM,ret_20d,0.01113541116577992
+Hybrid,LightGBM,ret_60d,0.04518316607007984
+Hybrid,LightGBM,ret_lag2,0.002491903383172765
+Hybrid,LightGBM,ret_lag3,0.002245317523288282
+Hybrid,LightGBM,ret_lag4,0.0008265828329384379
+Hybrid,LightGBM,ret_lag5,0.00261478244292004
+Hybrid,LightGBM,roll_mean_7,0.0048408533669543055
+Hybrid,LightGBM,roll_std_7,0.04010594867626858
+Hybrid,LightGBM,roll_mean_14,0.019810261705086547
+Hybrid,LightGBM,roll_std_14,0.1265292214362817
+Hybrid,LightGBM,roll_mean_30,0.038145743447915
+Hybrid,LightGBM,roll_std_30,0.6016511752971361
+Hybrid,LightGBM,nav_vs_ma20,0.011861545257096892
+Hybrid,LightGBM,nav_vs_ma50,0.016985799735192528
+Hybrid,LightGBM,drawdown_60,0.011464258356915545
+Hybrid,LightGBM,cat_ret_5d,0.01149992257060656
+Hybrid,LightGBM,mkt_eq_ret_1d,0.013369818704486896
+Hybrid,LightGBM,mkt_eq_ret_5d,0.01634542012100392

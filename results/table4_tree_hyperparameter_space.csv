@@ -1,0 +1,18 @@
+model,hyper_parameter,values_searched
+Random Forest,n_estimators,300
+Random Forest,max_depth,"6, 10, None"
+Random Forest,min_samples_leaf,"20, 50"
+Random Forest,max_features,0.5
+XGBoost,max_depth,"3, 5"
+XGBoost,min_child_weight,"5, 20"
+XGBoost,learning_rate,0.03
+XGBoost,subsample,0.8
+XGBoost,colsample_bytree,0.8
+XGBoost,n_estimators,2000
+LightGBM,num_leaves,"15, 31"
+LightGBM,min_child_samples,"50, 100"
+LightGBM,learning_rate,0.02
+LightGBM,subsample,0.8
+LightGBM,subsample_freq,1
+LightGBM,colsample_bytree,0.8
+LightGBM,n_estimators,2000

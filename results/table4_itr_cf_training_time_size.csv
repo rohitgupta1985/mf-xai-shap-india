@@ -1,0 +1,7 @@
+target,category,model,parameters,fit_seconds_per_seed,train_samples
+target_vol,Equity,iTransformer (cross-fund),42497,8.7,438
+target_vol,Debt,iTransformer (cross-fund),70849,28.7,439
+target_vol,Hybrid,iTransformer (cross-fund),75905,19.8,438
+target_ret,Equity,iTransformer (cross-fund),21601,8.9,438
+target_ret,Debt,iTransformer (cross-fund),37377,5.8,439
+target_ret,Hybrid,iTransformer (cross-fund),13025,6.6,438

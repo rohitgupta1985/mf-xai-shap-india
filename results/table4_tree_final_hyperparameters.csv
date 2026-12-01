@@ -1,0 +1,19 @@
+target,category,model,max_depth,min_samples_leaf,max_features,trees_used,min_child_weight,learning_rate,subsample,colsample_bytree,num_leaves,min_child_samples,subsample_freq
+target_vol,Equity,Random Forest,10.0,20.0,0.5,300,,,,,,,
+target_vol,Equity,XGBoost,5.0,,,684,5.0,0.03,0.8,0.8,,,
+target_vol,Equity,LightGBM,,,,175,,0.02,0.8,0.8,31.0,50.0,1.0
+target_vol,Debt,Random Forest,6.0,20.0,0.5,300,,,,,,,
+target_vol,Debt,XGBoost,5.0,,,219,5.0,0.03,0.8,0.8,,,
+target_vol,Debt,LightGBM,,,,308,,0.02,0.8,0.8,31.0,50.0,1.0
+target_vol,Hybrid,Random Forest,,20.0,0.5,300,,,,,,,
+target_vol,Hybrid,XGBoost,5.0,,,123,5.0,0.03,0.8,0.8,,,
+target_vol,Hybrid,LightGBM,,,,138,,0.02,0.8,0.8,31.0,100.0,1.0
+target_ret,Equity,Random Forest,6.0,20.0,0.5,300,,,,,,,
+target_ret,Equity,XGBoost,5.0,,,5,20.0,0.03,0.8,0.8,,,
+target_ret,Equity,LightGBM,,,,4,,0.02,0.8,0.8,31.0,100.0,1.0
+target_ret,Debt,Random Forest,6.0,50.0,0.5,300,,,,,,,
+target_ret,Debt,XGBoost,5.0,,,1,5.0,0.03,0.8,0.8,,,
+target_ret,Debt,LightGBM,,,,2,,0.02,0.8,0.8,31.0,100.0,1.0
+target_ret,Hybrid,Random Forest,6.0,50.0,0.5,300,,,,,,,
+target_ret,Hybrid,XGBoost,5.0,,,18,5.0,0.03,0.8,0.8,,,
+target_ret,Hybrid,LightGBM,,,,21,,0.02,0.8,0.8,31.0,100.0,1.0

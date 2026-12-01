@@ -1,0 +1,25 @@
+category,scheme_code,date,model,predicted_vol,actual_vol,explanation
+Equity,148404,2026-05-14,LightGBM,30.35,12.59,"BANK OF INDIA FLEXI CAP FUND - Direct Plan - Growth — 14 May 2026
+Expected ups and downs over the next month: about 30.4% a year (well above the usual 13.4% for equity funds).
+Main reasons:
+  • Avg daily return, 30 days was +0.43% a day — this raises the risk forecast by 4.1 points.
+  • Category return, last week was -2.4% — this raises the risk forecast by 2.9 points.
+  • Return, last week was -2.7% — this raises the risk forecast by 1.5 points."
+Equity,148404,2025-12-24,LightGBM,10.94,13.8,"BANK OF INDIA FLEXI CAP FUND - Direct Plan - Growth — 24 Dec 2025
+Expected ups and downs over the next month: about 10.9% a year (below the usual 13.4% for equity funds).
+Main reasons:
+  • Avg daily return, 30 days was -0.05% a day — this lowers the risk forecast by 2.1 points.
+  • Return, last 3 months was +1.3% — this lowers the risk forecast by 0.6 points.
+  • Category return, last week was +1.4% — this lowers the risk forecast by 0.5 points."
+Debt,120590,2026-05-11,LSTM,3.22,3.76,"ICICI Prudential Gilt Fund - Direct Plan - Growth — 11 May 2026
+Expected ups and downs over the next month: about 3.2% a year (well above the usual 0.7% for debt funds).
+Main reasons:
+  • Volatility, last 30 days was 5.6% a year — this raises the risk forecast by 2.1 points.
+  • Volatility, last 14 days was 4.1% a year — this raises the risk forecast by 0.4 points.
+  • Fall from 3-month high was -0.7% — this raises the risk forecast by 0.4 points."
+Hybrid,151713,2026-03-11,Random Forest,15.26,26.41,"quant Dynamic Asset Allocation Fund - Direct Plan - Growth Option — 11 Mar 2026
+Expected ups and downs over the next month: about 15.3% a year (well above the usual 5.2% for hybrid funds).
+Main reasons:
+  • Volatility, last 30 days was 14.8% a year — this raises the risk forecast by 3.8 points.
+  • Volatility, last 14 days was 14.3% a year — this raises the risk forecast by 1.7 points.
+  • Return, last 3 months was -5.4% — this raises the risk forecast by 1.2 points."

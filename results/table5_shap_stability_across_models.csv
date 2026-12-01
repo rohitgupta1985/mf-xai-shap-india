@@ -1,0 +1,31 @@
+category,model_a,model_b,spearman
+Equity,Random Forest,XGBoost,0.735064935064935
+Equity,Random Forest,LightGBM,0.9077922077922078
+Equity,Random Forest,LSTM,0.5441558441558442
+Equity,Random Forest,iTransformer,0.2
+Equity,XGBoost,LightGBM,0.9012987012987014
+Equity,XGBoost,LSTM,0.5844155844155844
+Equity,XGBoost,iTransformer,0.20519480519480518
+Equity,LightGBM,LSTM,0.5532467532467533
+Equity,LightGBM,iTransformer,0.29740259740259745
+Equity,LSTM,iTransformer,-0.05454545454545454
+Debt,Random Forest,XGBoost,0.6363636363636362
+Debt,Random Forest,LightGBM,0.6571428571428571
+Debt,Random Forest,LSTM,0.6935064935064935
+Debt,Random Forest,iTransformer,0.13116883116883118
+Debt,XGBoost,LightGBM,0.9766233766233766
+Debt,XGBoost,LSTM,0.42987012987012985
+Debt,XGBoost,iTransformer,0.5233766233766234
+Debt,LightGBM,LSTM,0.43636363636363634
+Debt,LightGBM,iTransformer,0.5298701298701299
+Debt,LSTM,iTransformer,0.2675324675324675
+Hybrid,Random Forest,XGBoost,0.9584415584415583
+Hybrid,Random Forest,LightGBM,0.9714285714285713
+Hybrid,Random Forest,LSTM,0.6207792207792208
+Hybrid,Random Forest,iTransformer,0.05844155844155843
+Hybrid,XGBoost,LightGBM,0.9688311688311689
+Hybrid,XGBoost,LSTM,0.6181818181818182
+Hybrid,XGBoost,iTransformer,0.03506493506493507
+Hybrid,LightGBM,LSTM,0.5987012987012986
+Hybrid,LightGBM,iTransformer,0.07402597402597402
+Hybrid,LSTM,iTransformer,0.13116883116883118

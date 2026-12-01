@@ -1,0 +1,10 @@
+category,model,spearman_shap_vs_builtin
+Equity,Random Forest,0.922077922077922
+Equity,XGBoost,0.6818181818181818
+Equity,LightGBM,0.8974025974025974
+Debt,Random Forest,0.8818181818181818
+Debt,XGBoost,0.6051948051948052
+Debt,LightGBM,0.8012987012987013
+Hybrid,Random Forest,0.9402597402597404
+Hybrid,XGBoost,0.8532467532467533
+Hybrid,LightGBM,0.9129870129870129
